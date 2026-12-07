@@ -104,3 +104,14 @@ These potential benefits have not been clinically validated.
 This project demonstrates the application of Python and machine learning to a real-world healthcare problem. It emphasizes model optimization, reproducibility, ethical evaluation, and responsible AI development.
 
 This repository is intended for academic and research purposes and is not a clinically validated medical system.
+
+## Individual Contribution and Version Control
+
+Following the instructor's approval, this project was completed individually by Karthik Reddy Meedimala.
+
+The project covers data preprocessing, exploratory data analysis, model development, hyperparameter tuning, performance evaluation, ethical assessment, and real-world healthcare applications.
+
+Google Colab was used for Python development and experimentation. GitHub was used for source code management, version tracking, project documentation, and reproducibility.
+
+The repository maintains a commit history of the notebook, README documentation, and Python library dependencies.
+
